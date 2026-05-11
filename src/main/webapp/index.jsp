@@ -1,5 +1,7 @@
 <html>
 <body>
-<h2>Hello World!</h2>
+ <h1>Maven Web Application Deployed Successfully</h1> 
+<h2>Using Jenkins + Ansible + Tomcat</h2> 
+<p>CI/CD Pipeline executed successfully!</p>
 </body>
 </html>
